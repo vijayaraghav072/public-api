@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Vijay",
+    "email": "vijay@example.com",
+    "role": "Frontend Developer",
+    "campaign": "Summer Sale",
+    "status": "Active",
+    "opened": true,
+    "clicked": true,
+    "read": true,
+    "openCount": 5,
+    "clickCount": 2,
+    "lastOpened": "2026-06-08T10:30:00Z",
+    "lastClicked": "2026-06-08T10:35:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Roshini",
+    "email": "roshini@example.com",
+    "role": "Designer",
+    "campaign": "Summer Sale",
+    "status": "Active",
+    "opened": true,
+    "clicked": false,
+    "read": true,
+    "openCount": 3,
+    "clickCount": 0,
+    "lastOpened": "2026-06-08T09:15:00Z",
+    "lastClicked": null
+  },
+  {
+    "id": 3,
+    "name": "Arun",
+    "email": "arun@example.com",
+    "role": "Marketing Manager",
+    "campaign": "Product Launch",
+    "status": "Inactive",
+    "opened": false,
+    "clicked": false,
+    "read": false,
+    "openCount": 0,
+    "clickCount": 0,
+    "lastOpened": null,
+    "lastClicked": null
+  }
+]
