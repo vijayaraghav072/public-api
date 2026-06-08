@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Opened Last Campaign",
+    "description": "Contacts who opened the last email campaign",
+    "contactsCount": 1245,
+    "createdAt": "2026-06-01T10:00:00Z",
+    "status": "Active",
+    "rules": [
+      {
+        "field": "opened",
+        "operator": "equals",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Clicked Email Links",
+    "description": "Contacts who clicked at least one link",
+    "contactsCount": 856,
+    "createdAt": "2026-06-02T09:30:00Z",
+    "status": "Active",
+    "rules": [
+      {
+        "field": "clicked",
+        "operator": "equals",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Inactive Subscribers",
+    "description": "No opens or clicks in the last 30 days",
+    "contactsCount": 432,
+    "createdAt": "2026-06-03T14:15:00Z",
+    "status": "Active",
+    "rules": [
+      {
+        "field": "opened",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "field": "clicked",
+        "operator": "equals",
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Premium Customers",
+    "description": "Customers with premium subscription",
+    "contactsCount": 298,
+    "createdAt": "2026-06-04T11:45:00Z",
+    "status": "Active",
+    "rules": [
+      {
+        "field": "subscriptionType",
+        "operator": "equals",
+        "value": "Premium"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Chennai Users",
+    "description": "Contacts located in Chennai",
+    "contactsCount": 672,
+    "createdAt": "2026-06-05T16:20:00Z",
+    "status": "Draft",
+    "rules": [
+      {
+        "field": "city",
+        "operator": "equals",
+        "value": "Chennai"
+      }
+    ]
+  }
+]
